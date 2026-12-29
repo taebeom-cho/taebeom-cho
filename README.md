@@ -1,6 +1,6 @@
 # Taebeom Cho (조태범)
 
-Undergraduate student, Mechanical Engineering, Ajou University  
+B.S. student, Mechanical Engineering, Ajou University (2022 – present)  
 Winter Research Intern, BOM Lab (Prof. Seong Hyeon Park, Department of Software, Ajou University), Dec 2026 –  
 Email: tb256@ajou.ac.kr
 
@@ -8,23 +8,38 @@ Email: tb256@ajou.ac.kr
 
 ## Research Interests
 
-- Learning-based robot control
-- Robots that notice contact and failure from vision and joint torque, and correct their own motion
+- Robot learning from demonstrations and learning-based control
+- Dexterous manipulation and contact sensing for grasping
+- Robots that notice contact and failure from vision and joint signals, and correct their own motion
 
-## Current Work (BOM Lab, Winter 2026–27)
+## Winter Research Plan (BOM Lab, Dec 2026 – Feb 2027)
 
-- Assembling an OpenArm open-source robot arm from parts
-- Collecting demonstration data and training imitation-learning policies
-- Motion correction using contact and failure signals
+**Goal:** Explore learning-based control methods that use visual and joint data to adapt a learned robot policy to the real environment, reducing unnecessary motion and grasp failures.
 
-## Experience
+- Assemble and calibrate an OpenArm open-source robot arm
+- Collect demonstration data and train imitation-learning policies
+- Correct motion using contact and failure signals
 
-- **Imitation learning on RB-Y1** — Trained an ACT (Action Chunking with Transformers) policy on a Rainbow Robotics RB-Y1.
-- **Contact classification on a low-cost arm (SO-101)** — Studied whether an SO-101 arm can tell a human grasp, a carried load, and a wall apart from motor current alone. Results so far come from simulation of the arm and its servos; hardware tests are planned.
-- **Hyundai Mobis Robotics Challenge** — Designed and built a gripper prototype in a three-person team.
-- **DR4R Lab** — Participant, robotics study and project group.
-- **Modulabs (모두의연구소)** — Teaching assistant for a four-week course for working professionals.
+## Research and Project Experience
+
+- **Real-robot grasping with RB-Y1** (Modulabs Physical AI Program, 2026) — Collected about 50 teleoperated grasping demonstrations, trained an ACT policy with Hugging Face LeRobot, and refined it with HIL-SERL on the physical robot. Observed gripper oscillation and missed grasps, and identified inconsistent approach paths across demonstrations as a likely cause.
+- **Motor current and contact detection** (2026 – present) — Studying whether a low-cost SO-101 arm can tell a deliberate grasp from an unintended collision when both raise motor current. Designed test conditions for free motion, grasping and obstacle contact. Results so far come from simulation of the arm and its servos; hardware tests are planned.
+- **4-DOF manipulator** (ATOM Robotics Club, Ajou University, 2026) — Designed the links, brackets and gripper in Fusion 360 and 3D-printed them. Derived analytical inverse kinematics, checked it with forward kinematics in simulation, and ran it on the physical arm with ROS 2.
+- **Pick-and-place simulation** (2026) — Implemented forward and inverse kinematics and ran pick-and-place sequences with joint-space and straight-line motion in a simulator.
+- **Three-finger gripper** (Hyundai MOBIS Robotics Challenge, 2026) — Built a cardboard gripper with a fixed thumb and two passive fingers (rubber bands and pin joints) in a team of three.
+- **Line-following robot** (Adventure Design course, 2022) — Tested a MATLAB feedback controller in simulation and on a physical vehicle, and tuned steering with teammates.
+
+## Teaching and Activities
+
+- **Teaching Assistant, Physical AI with RL and VLA**, Modulabs (2026) — Four-week course for working professionals; helped participants with robot control, path planning and AI-based picking on a real robot.
+- **Member, DR4R Lab** (2026 – present)
+- **Member, ATOM Robotics Club**, Ajou University (2026)
 
 ## Coursework
 
-Machine Learning, Dynamics, Circuit Theory, Fluid Mechanics, Engineering Mathematics
+Machine Learning, Numerical Analysis, Python Programming, Engineering Mathematics, Dynamics, Statics, Solid Mechanics, Circuit Theory
+
+## Skills
+
+- **Programming:** Python, MATLAB
+- **Robotics:** ROS 2, MuJoCo, Hugging Face LeRobot, Dynamixel SDK, Ubuntu, Fusion 360
